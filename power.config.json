@@ -1,0 +1,13 @@
+{
+  "appId": "22020204-83b7-419a-82d8-f20c1929c021",
+  "appDisplayName": "HowToCodeApp",
+  "description": null,
+  "environmentId": "195bf5b2-cd53-4fbc-bc74-c9b163293b86",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "region": "prod",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}
